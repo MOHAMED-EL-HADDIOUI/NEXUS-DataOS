@@ -6,6 +6,7 @@ RBAC/column policy -> limits -> cost gate. Produces ValidatedSQL or raises SqlRe
 from __future__ import annotations
 
 import re
+from typing import Any, cast
 
 import sqlglot
 import sqlglot.expressions as exp
@@ -56,7 +57,8 @@ def parse_sql(sql: str) -> exp.Expression:
         tree = sqlglot.parse_one(sql, read="postgres")
     except Exception as e:
         raise SqlRejected(f"parse error: {e}") from e
-    if tree is None:
+    if not isinstance(tree, exp.Expression):
+        # sqlglot>=27 types parse_one as Expr|None; we require a statement tree
         raise SqlRejected("empty statement")
     return tree
 
@@ -88,10 +90,10 @@ def check_statement_allowlist(tree: exp.Expression, raw: str) -> None:
         with_part = str(tree.args.get("with"))
     if _DATA_MODIFYING_CTE.search(with_part):
         # allow only if CTE body is SELECT; crude: reject if modifying kw inside WITH but not main
-        # sqlglot typed check:
-        for node in tree.walk():
-            if isinstance(node[0], (exp.Insert, exp.Update, exp.Delete, exp.Drop, exp.Create)):  # type: ignore[index]
-                raise SqlRejected("data-modifying CTE not allowed")
+        # find_all (not walk): walk() yields (node, parent, key) tuples on
+        # sqlglot v26 but bare nodes on v30 — find_all is stable on both.
+        for _n in tree.find_all(exp.Insert, exp.Update, exp.Delete, exp.Drop, exp.Create):
+            raise SqlRejected("data-modifying CTE not allowed")
     for _bad in [" into ", "copy ", "call ", "do $$", "set ", "lock ", ";"]:
         # reject SET/LOCK/COPY/CALL/INTO as whole words
         pass
@@ -119,10 +121,11 @@ def check_statement_allowlist(tree: exp.Expression, raw: str) -> None:
 
 def check_function_denylist(tree: exp.Expression, denylist: set[str] | None = None) -> None:
     deny = {d.lower() for d in (denylist or _default_denylist())}
-    for node in tree.walk():
-        n = node[0]  # type: ignore[index]
+    # NOTE: Func.sql_name() is untyped in sqlglot v26 but typed in v30; the
+    # cast keeps mypy --strict green on both instead of a version-fragile ignore.
+    for n in tree.find_all(exp.Func):
         if isinstance(n, exp.Func):
-            fname = n.sql_name().lower().split(".")[-1].strip('"')  # type: ignore[no-untyped-call]
+            fname = cast(Any, n).sql_name().lower().split(".")[-1].strip('"')
             # also check raw sql for dblink* prefix
             base = fname.split("(")[0]
             if base in deny or any(base.startswith(d.rstrip("*")) for d in deny if d.endswith("*")):
