@@ -6,12 +6,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v3
-      - run: cd backend && uv pip install --system -e ".[dev]"
-      - run: cd backend && ruff check src tests
-      - run: cd backend && ruff format --check src tests
-      - run: cd backend && mypy --strict src/nexus/sql_safety src/nexus/governance src/nexus/domain
-      - run: cd backend && import-linter lint
-      - run: cd backend && pytest -q
+      - run: cd backend && uv venv .venv && uv pip install --python .venv/bin/python -e ".[dev]"
+      - run: cd backend && .venv/bin/ruff check src tests
+      - run: cd backend && .venv/bin/ruff format --check src tests
+      - run: cd backend && .venv/bin/mypy --strict src/nexus/sql_safety src/nexus/governance src/nexus/domain
+      - run: cd backend && .venv/bin/import-linter lint
+      - run: cd backend && .venv/bin/pytest -q
   docker:
     runs-on: ubuntu-latest
     steps:
