@@ -1,0 +1,1 @@
+{"method":"20 sequential POST /ask via TestClient, mock LLM, single process","n_requests":20,"wall_seconds":0.4,"rps":50.0,"errors":0,"label":"synthetic throughput floor, NOT production performance","date":"2026-10-03","k6_installed":false}

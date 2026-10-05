@@ -1,0 +1,1 @@
+{"accuracy_note": "mock-LLM floor measured offline; real-LLM runs via make eval-smoke overwrite docs/results/", "behavior_accuracy": 1.0, "config": "full", "execution_accuracy": 0.7, "n": 100, "n_measurable": 100}

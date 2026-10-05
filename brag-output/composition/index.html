@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>NEXUS DataOS — Launch</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Fira Sans"; font-weight: 600; src: url("assets/fonts/FiraSans-600.woff2") format("woff2"); }
+  @font-face { font-family: "Fira Sans"; font-weight: 700; src: url("assets/fonts/FiraSans-700.woff2") format("woff2"); }
+  @font-face { font-family: "Fira Code"; font-weight: 500; src: url("assets/fonts/FiraCode-500.woff2") format("woff2"); }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0b1220; }
+  body { font-family: "Fira Sans", system-ui, sans-serif; color: #dbeafe; }
+  #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #0b1220; }
+  .clip { position: absolute; inset: 0; overflow: hidden; }
+  .scene-bg { position: absolute; inset: 0; background: #0b1220; }
+  .headline {
+    position: absolute; left: 0; right: 0; bottom: 120px; text-align: center;
+    font-size: 76px; font-weight: 700; letter-spacing: -0.01em; color: #ffffff;
+    text-shadow: 0 4px 40px rgb(0 0 0 / 0.6); margin: 0;
+  }
+  .caption {
+    position: absolute; left: 0; right: 0; bottom: 64px; text-align: center;
+    font-family: "Fira Code", monospace; font-size: 22px; color: #94a3b8; margin: 0;
+  }
+  .chip {
+    position: absolute; padding: 14px 26px; border-radius: 12px; font-size: 26px; font-weight: 600;
+    background: #111c33; border: 1px solid #3b82f6; color: #dbeafe; white-space: nowrap;
+  }
+  .shot { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: cover; }
+  .scrim { position: absolute; inset: 0; background: linear-gradient(transparent 40%, rgb(6 11 22 / 0.88)); }
+  .answer-callout {
+    position: absolute; left: 0; right: 0; top: 300px; text-align: center;
+  }
+  .answer-callout-inner {
+    display: inline-block; max-width: 1240px;
+    background: rgb(17 28 51 / 0.96); border: 2px solid #16a34a; border-radius: 18px;
+    padding: 26px 54px; text-align: center; box-shadow: 0 24px 90px rgb(0 0 0 / 0.6);
+  }
+  .answer-callout .q { font-size: 26px; color: #94a3b8; margin: 0 0 10px; }
+  .answer-callout .a { font-family: "Fira Code", monospace; font-size: 46px; font-weight: 500; color: #ffffff; margin: 0; white-space: nowrap; }
+  .pill {
+    display: inline-block; padding: 10px 28px; margin: 0 8px; border-radius: 999px;
+    font-family: "Fira Code", monospace; font-size: 24px; font-weight: 500;
+    background: #111c33; border: 1px solid #3b82f6; color: #dbeafe;
+  }
+  .pill.lit { background: #16a34a; border-color: #16a34a; color: #ffffff; }
+  .badge {
+    display: inline-block; padding: 14px 30px; margin: 10px; border-radius: 14px;
+    font-size: 30px; font-weight: 700; background: #111c33;
+    border: 2px solid #d97706; color: #ffffff; white-space: nowrap;
+  }
+  .ribbon-node {
+    position: absolute; top: 430px; width: 220px; margin-left: -110px; text-align: center;
+    padding: 20px 0; border-radius: 14px; background: #111c33; border: 1px solid #24365c;
+    font-size: 30px; font-weight: 600; color: #94a3b8;
+  }
+  .ribbon-node.lit { border-color: #3b82f6; color: #ffffff; box-shadow: 0 0 40px rgb(59 130 246 / 0.45); }
+  .panel { position: absolute; top: 130px; width: 600px; border-radius: 16px; overflow: hidden;
+    border: 1px solid #3b82f6; box-shadow: 0 20px 80px rgb(0 0 0 / 0.55); }
+  .panel img { display: block; width: 600px; height: 338px; object-fit: cover; object-position: top; }
+  .panel p { margin: 0; padding: 14px 20px; font-size: 24px; font-weight: 600; background: #111c33; color: #dbeafe; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-width="1920" data-height="1080" data-duration="20">
+
+  <!-- S1 0.0-3.0 DATA EVERYWHERE -->
+  <section id="nx-s1" class="clip" data-start="0" data-duration="3" data-track-index="1">
+    <div class="scene-bg"></div>
+    <svg id="nx-s1-links" width="1920" height="1080" style="position:absolute;inset:0">
+      <g stroke="#3b82f6" stroke-width="3" stroke-opacity="0.6">
+        <line x1="960" y1="480" x2="240" y2="200" />
+        <line x1="960" y1="480" x2="1680" y2="200" />
+        <line x1="960" y1="480" x2="240" y2="760" />
+        <line x1="960" y1="480" x2="1680" y2="760" />
+        <line x1="960" y1="480" x2="960" y2="140" />
+        <line x1="960" y1="480" x2="960" y2="830" />
+      </g>
+    </svg>
+    <div class="chip" id="nx-chip-1" style="left:120px;top:170px">PostgreSQL</div>
+    <div class="chip" id="nx-chip-2" style="left:1560px;top:170px">CSV upload</div>
+    <div class="chip" id="nx-chip-3" style="left:120px;top:730px">REST API</div>
+    <div class="chip" id="nx-chip-4" style="left:1560px;top:730px">Reviews</div>
+    <div class="chip" id="nx-chip-5" style="left:840px;top:110px">Payments</div>
+    <div class="chip" id="nx-chip-6" style="left:850px;top:800px">Refunds</div>
+    <div id="nx-s1-mark" style="position:absolute;left:860px;top:380px;width:200px;height:200px">
+      <svg width="200" height="200" viewBox="0 0 48 48">
+        <rect x="2" y="2" width="44" height="44" rx="12" fill="#1e40af" />
+        <g stroke="#ffffff" stroke-opacity="0.75" stroke-width="2.5" stroke-linecap="round">
+          <line x1="24" y1="24" x2="24" y2="11" /><line x1="24" y1="24" x2="12" y2="35" /><line x1="24" y1="24" x2="36" y2="35" />
+        </g>
+        <circle cx="24" cy="11" r="3.6" fill="#ffffff" /><circle cx="12" cy="35" r="3.6" fill="#ffffff" />
+        <circle cx="36" cy="35" r="3.6" fill="#ffffff" />
+        <circle cx="24" cy="24" r="5" fill="#d97706" stroke="#ffffff" stroke-width="2" />
+      </svg>
+    </div>
+    <h1 class="headline" id="nx-s1-title">Your data is everywhere.</h1>
+  </section>
+
+  <!-- S2 3.0-6.5 ONE INTELLIGENT DATA LAYER -->
+  <section id="nx-s2" class="clip" data-start="3" data-duration="3.5" data-track-index="1">
+    <div class="scene-bg"></div>
+    <div id="nx-s2-track" style="position:absolute;left:120px;right:120px;top:544px;height:6px;background:#24365c;border-radius:3px"></div>
+    <div id="nx-s2-pulse" style="position:absolute;top:532px;left:120px;width:30px;height:30px;border-radius:50%;background:#d97706;box-shadow:0 0 30px #d97706"></div>
+    <div class="ribbon-node" id="nx-rn-1" style="left:240px">INGEST</div>
+    <div class="ribbon-node" id="nx-rn-2" style="left:528px">CATALOG</div>
+    <div class="ribbon-node" id="nx-rn-3" style="left:816px">QUERY</div>
+    <div class="ribbon-node" id="nx-rn-4" style="left:1104px">KNOWLEDGE</div>
+    <div class="ribbon-node" id="nx-rn-5" style="left:1392px">RAG · AGENTS</div>
+    <div class="ribbon-node" id="nx-rn-6" style="left:1680px">ACTION</div>
+    <p class="caption" id="nx-s2-sub">Postgres · pgvector · LangGraph · Redis · dbt + Dagster</p>
+    <h1 class="headline" id="nx-s2-title">One intelligent data layer.</h1>
+  </section>
+
+  <!-- S3 6.5-12.0 ASK -> REASON -> ACT -->
+  <section id="nx-s3" class="clip" data-start="6.5" data-duration="5.5" data-track-index="1">
+    <div id="nx-s3-ask">
+      <img class="shot" src="assets/shots/shot-ask.png" alt="NEXUS Ask interface answering a revenue question" />
+      <div class="scrim"></div>
+      <div class="answer-callout" id="nx-s3-answer">
+        <div id="nx-s3-answer-inner" class="answer-callout-inner">
+          <p class="q">What was revenue in September 2025?</p>
+          <p class="a">Revenue is 84548.45.</p>
+        </div>
+      </div>
+    </div>
+    <div id="nx-s3-trace" style="position:absolute;inset:0">
+      <img class="shot" src="assets/shots/shot-trace.png" alt="NEXUS agent execution trace with validated SQL and lineage" />
+      <div class="scrim"></div>
+      <div id="nx-s3-pills" style="position:absolute;left:0;right:0;bottom:220px;text-align:center">
+        <span class="pill" id="nx-pill-1">PLAN</span><span class="pill" id="nx-pill-2">VALIDATE</span><span class="pill" id="nx-pill-3">EXECUTE</span><span class="pill" id="nx-pill-4">VERIFY</span>
+      </div>
+      <p class="caption" id="nx-s3-cap">validated · verified · traced — execution steps, not chain-of-thought</p>
+    </div>
+  </section>
+
+  <!-- S4 12.0-15.5 AGENTIC DATA OPERATIONS -->
+  <section id="nx-s4" class="clip" data-start="12" data-duration="3.5" data-track-index="1">
+    <div class="scene-bg"></div>
+    <div class="panel" id="nx-pn-1" data-layout-allow-overflow style="left:60px"><img src="assets/shots/shot-pipelines.png" alt="Pipeline generation with quality report" /><p>Generate pipelines</p></div>
+    <div class="panel" id="nx-pn-2" style="left:660px"><img src="assets/shots/shot-dashboard.png" alt="Cost and latency dashboard" /><p>Observe cost &amp; latency</p></div>
+    <div class="panel" id="nx-pn-3" data-layout-allow-overflow style="left:1260px"><img src="assets/shots/shot-approvals.png" alt="Hash-bound approval card" /><p>Approve governed actions</p></div>
+    <h1 class="headline" id="nx-s4-title">Beyond answers: pipelines, approvals, costs.</h1>
+  </section>
+
+  <!-- S5 15.5-17.5 TRUST LAYER -->
+  <section id="nx-s5" class="clip" data-start="15.5" data-duration="2" data-track-index="1">
+    <img class="shot" src="assets/shots/shot-approvals.png" alt="" style="filter:brightness(0.35)" />
+    <div id="nx-s5-badges" style="position:absolute;left:60px;right:60px;top:320px;text-align:center">
+      <div><span class="badge" id="nx-bg-1">DENIED destructive request</span><span class="badge" id="nx-bg-2">hash-bound APPROVAL</span></div>
+      <div style="margin-top:4px"><span class="badge" id="nx-bg-3">append-only AUDIT</span><span class="badge" id="nx-bg-4">eval 0.70 / 1.00</span></div>
+    </div>
+    <h1 class="headline" id="nx-s5-title" style="font-size:64px">Built for governed AI data workflows.</h1>
+  </section>
+
+  <!-- S6 17.5-20.0 REVEAL -->
+  <section id="nx-s6" class="clip" data-start="17.5" data-duration="2.5" data-track-index="1">
+    <div class="scene-bg" style="background:#060b16"></div>
+    <div id="nx-s6-lockup" style="position:absolute;inset:0;text-align:center;padding-top:300px">
+      <svg id="nx-s6-mark" width="150" height="150" viewBox="0 0 48 48" role="img" aria-label="NEXUS DataOS logo">
+        <rect x="2" y="2" width="44" height="44" rx="12" fill="#1e40af" />
+        <g stroke="#ffffff" stroke-opacity="0.75" stroke-width="2.5" stroke-linecap="round">
+          <line x1="24" y1="24" x2="24" y2="11" /><line x1="24" y1="24" x2="12" y2="35" /><line x1="24" y1="24" x2="36" y2="35" />
+        </g>
+        <circle cx="24" cy="11" r="3.6" fill="#ffffff" /><circle cx="12" cy="35" r="3.6" fill="#ffffff" />
+        <circle cx="36" cy="35" r="3.6" fill="#ffffff" />
+        <circle cx="24" cy="24" r="5" fill="#d97706" stroke="#ffffff" stroke-width="2" />
+      </svg>
+      <p id="nx-s6-name" style="font-size:110px;font-weight:700;color:#ffffff;margin:24px 0 0;letter-spacing:-0.02em">NEXUS DataOS</p>
+      <p id="nx-s6-sub" style="font-size:34px;color:#94a3b8;margin:16px 0 0">The AI-Native Operating System for Enterprise Data</p>
+      <p id="nx-s6-tag" style="font-family:'Fira Code',monospace;font-size:30px;color:#d97706;margin:28px 0 0">Connect. Understand. Act.</p>
+    </div>
+  </section>
+
+  <!-- AUDIO -->
+  <audio id="bg-music" data-start="0" data-duration="20" data-track-index="10" data-volume="0.35" src="assets/music/happy-beats-business-moves-vol-12-by-ende-dot-app.mp3"></audio>
+  <audio id="sfx-run" data-start="7.1" data-duration="1" data-track-index="11" data-volume="0.8" src="assets/sfx/interface/click_001.ogg"></audio>
+  <audio id="sfx-answer" data-start="10" data-duration="1.48" data-track-index="12" data-volume="0.8" src="assets/sfx/impact/impactBell_heavy_000.ogg"></audio>
+  <audio id="sfx-panels" data-start="12" data-duration="0.11" data-track-index="13" data-volume="0.7" src="assets/sfx/interface/drop_001.ogg"></audio>
+  <audio id="sfx-trust" data-start="15.5" data-duration="0.18" data-track-index="14" data-volume="0.7" src="assets/sfx/impact/impactSoft_medium_001.ogg"></audio>
+  <audio id="sfx-reveal" data-start="17.6" data-duration="0.65" data-track-index="15" data-volume="0.8" src="assets/sfx/impact/impactBell_heavy_003.ogg"></audio>
+</div>
+<script>
+  var tl = gsap.timeline({ paused: true });
+  // S1 convergence 0.0-3.0
+  tl.fromTo("#nx-s1-links", { opacity: 0 }, { opacity: 1, duration: 1.6, ease: "power1.out" }, 0.2);
+  tl.fromTo("#nx-chip-1", { x: -500, y: -260, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 1.4, ease: "power2.out" }, 0.1);
+  tl.fromTo("#nx-chip-2", { x: 500, y: -260, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 1.4, ease: "power2.out" }, 0.15);
+  tl.fromTo("#nx-chip-3", { x: -500, y: 260, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 1.4, ease: "power2.out" }, 0.2);
+  tl.fromTo("#nx-chip-4", { x: 500, y: 260, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 1.4, ease: "power2.out" }, 0.25);
+  tl.fromTo("#nx-chip-5", { x: 0, y: -320, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 1.4, ease: "power2.out" }, 0.3);
+  tl.fromTo("#nx-chip-6", { x: 0, y: 320, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 1.4, ease: "power2.out" }, 0.35);
+  tl.fromTo("#nx-s1-mark", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "back.out(1.6)" }, 1.5);
+  tl.fromTo("#nx-s1-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 1.7);
+  // S2 ribbon 3.0-6.5
+  tl.fromTo("#nx-s2-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 3.1);
+  tl.fromTo("#nx-s2-sub", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 3.5);
+  tl.fromTo("#nx-s2-pulse", { x: 0, opacity: 0 }, { x: 1440, opacity: 1, duration: 2.8, ease: "none" }, 3.2);
+  tl.fromTo("#nx-rn-1", { opacity: 0.25 }, { opacity: 1, duration: 0.25 }, 3.3);
+  tl.fromTo("#nx-rn-2", { opacity: 0.25 }, { opacity: 1, duration: 0.25 }, 3.8);
+  tl.fromTo("#nx-rn-3", { opacity: 0.25 }, { opacity: 1, duration: 0.25 }, 4.3);
+  tl.fromTo("#nx-rn-4", { opacity: 0.25 }, { opacity: 1, duration: 0.25 }, 4.8);
+  tl.fromTo("#nx-rn-5", { opacity: 0.25 }, { opacity: 1, duration: 0.25 }, 5.3);
+  tl.fromTo("#nx-rn-6", { opacity: 0.25 }, { opacity: 1, duration: 0.25 }, 5.8);
+  // S3 hero 6.5-12.0 (ask push-in, answer pop, trace steps)
+  tl.fromTo("#nx-s3-ask img", { scale: 1 }, { scale: 1.05, duration: 4.1, ease: "none" }, 6.5);
+  tl.fromTo("#nx-s3-answer-inner", { scale: 0.92, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.5)" }, 10.0);
+  tl.fromTo("#nx-s3-ask", { opacity: 1 }, { opacity: 0, duration: 0.35, ease: "power1.in" }, 10.6);
+  tl.fromTo("#nx-s3-trace", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 10.6);
+  tl.fromTo("#nx-pill-1", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3 }, 10.8);
+  tl.fromTo("#nx-pill-2", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3 }, 11.2);
+  tl.fromTo("#nx-pill-3", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3 }, 11.6);
+  tl.fromTo("#nx-pill-4", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3 }, 11.9);
+  tl.fromTo("#nx-s3-cap", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 11.4);
+  // S4 panels 12.0-15.5
+  tl.fromTo("#nx-pn-1", { x: -620, opacity: 0 }, { x: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 12.1);
+  tl.fromTo("#nx-pn-2", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 12.3);
+  tl.fromTo("#nx-pn-3", { x: 620, opacity: 0 }, { x: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 12.5);
+  tl.fromTo("#nx-s4-title", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 12.9);
+  // S5 trust 15.5-17.5
+  tl.fromTo("#nx-bg-1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, 15.6);
+  tl.fromTo("#nx-bg-2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, 15.9);
+  tl.fromTo("#nx-bg-3", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, 16.2);
+  tl.fromTo("#nx-bg-4", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, 16.5);
+  tl.fromTo("#nx-s5-title", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, 16.6);
+  // S6 reveal 17.5-20.0
+  tl.fromTo("#nx-s6-mark", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.4)" }, 17.6);
+  tl.fromTo("#nx-s6-name", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, 18.0);
+  tl.fromTo("#nx-s6-sub", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 18.5);
+  tl.fromTo("#nx-s6-tag", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 19.0);
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
+

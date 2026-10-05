@@ -1,0 +1,32 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      - run: cd backend && uv pip install --system -e ".[dev]"
+      - run: cd backend && ruff check src tests
+      - run: cd backend && ruff format --check src tests
+      - run: cd backend && mypy --strict src/nexus/sql_safety src/nexus/governance src/nexus/domain
+      - run: cd backend && import-linter lint
+      - run: cd backend && pytest -q
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose build api web sandbox-runner
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: cd frontend && npm ci && npm run typecheck && npm run build
+  nightly-eval:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd backend && python -m nexus.evals.runner --limit 10 --config full

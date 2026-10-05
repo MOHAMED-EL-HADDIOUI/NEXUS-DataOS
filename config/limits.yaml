@@ -1,0 +1,51 @@
+sql:
+  default_limit: 1000
+  max_limit: 10000
+  statement_timeout_ms: 30000
+  max_result_rows: 10000
+  max_result_bytes: 5000000
+  max_cost: 100000000.0
+  max_estimated_rows: 1000000
+
+  function_denylist:
+    - pg_sleep
+    - pg_read_file
+    - pg_ls_dir
+    - pg_read_binary_file
+    - lo_import
+    - lo_export
+    - dblink
+    - dblink_exec
+    - set_config
+    - pg_terminate_backend
+    - pg_cancel_backend
+    - pg_reload_conf
+    - pg_execute_server_program
+    - copy_program
+
+  blocked_schemas:
+    - pg_catalog
+    - information_schema
+    - pg_toast
+
+agent:
+  max_attempts: 3
+  max_clarification_rounds: 2
+  analyze_retry_once: true
+
+validator:
+  null_rate_threshold: 0.5
+  duplicate_key_threshold: 0.05
+  pop_change_threshold: 0.5
+  min_rows_warning: 1
+  small_cell_threshold: 5
+
+cache:
+  mode: plan          # plan | result
+  ttl_s: 3600
+  result_ttl_s: 300
+  semantic_threshold: 0.92
+
+rate_limits:
+  requests_per_minute_per_user: 60
+  max_concurrent_runs_per_user: 5

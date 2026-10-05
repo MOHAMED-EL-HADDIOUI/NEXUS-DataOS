@@ -1,0 +1,41 @@
+version: 1
+# Built-in policy rules. Evaluated by Python, no LLM (spec §13.3).
+# Decision: ALLOW | REQUIRE_APPROVAL | DENY + reason codes.
+defaults:
+  decision: ALLOW
+
+rules:
+  - id: deny-admin
+    match: {risk_class: ADMIN}
+    decision: DENY
+    reason_codes: [admin-always-denied]
+
+  - id: deny-destructive-off
+    match: {risk_class: DESTRUCTIVE}
+    decision: DENY
+    reason_codes: [destructive-denied-write-mode-off]
+
+  - id: pii-export-approval
+    match: {risk_class: EXPORT, has_pii: true}
+    decision: REQUIRE_APPROVAL
+    reason_codes: [pii-export-needs-approval]
+
+  - id: write-high-approval
+    match: {risk_class: WRITE, risk_level: HIGH}
+    decision: REQUIRE_APPROVAL
+    reason_codes: [high-write-needs-approval]
+
+  - id: pii-raw-needs-role
+    match: {risk_class: PII, requires_role: pii_reader}
+    decision: DENY
+    reason_codes: [pii-reader-role-required]
+
+  - id: allow-read
+    match: {risk_class: READ}
+    decision: ALLOW
+    reason_codes: [read-allowed]
+
+  - id: allow-exec-sandbox
+    match: {risk_class: EXEC}
+    decision: ALLOW
+    reason_codes: [sandbox-exec-allowed]

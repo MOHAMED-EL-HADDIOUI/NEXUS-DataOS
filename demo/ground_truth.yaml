@@ -1,0 +1,11 @@
+planted_facts:
+  september:
+    revenue_up: true
+    aov_down: true
+    cause: discount campaign on Audio category
+  products_A_B:
+    revenue_up: true
+    sentiment_down: true
+  duplicates_table: orders_dup_test
+  legacy_schema: legacy (cryptic names, no FKs)
+  injection_review_id: 2

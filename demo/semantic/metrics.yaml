@@ -1,0 +1,24 @@
+version: 1
+metrics:
+  revenue:
+    description: Net revenue from completed orders
+    type: simple
+    base_table: orders
+    expression: SUM(orders.total_amount)
+    filters: ["orders.status = 'completed'"]
+    time_dimension: orders.order_date
+    dimensions: [products.category, customers.region]
+    unit: currency:USD
+    constraints: {min: 0}
+    synonyms: [sales, turnover]
+    certified: true
+  order_count:
+    type: simple
+    base_table: orders
+    expression: COUNT(DISTINCT orders.id)
+    filters: ["orders.status = 'completed'"]
+  average_order_value:
+    type: ratio
+    numerator: revenue
+    denominator: order_count
+    unit: currency:USD

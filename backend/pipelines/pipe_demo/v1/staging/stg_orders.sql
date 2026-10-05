@@ -1,0 +1,1 @@
+select id, customer_id, total_amount, status, order_date from {{ source('raw', 'orders') }}

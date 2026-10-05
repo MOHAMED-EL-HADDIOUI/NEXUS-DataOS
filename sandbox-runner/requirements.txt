@@ -1,0 +1,4 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+dbt-core>=1.8
+dbt-postgres>=1.8

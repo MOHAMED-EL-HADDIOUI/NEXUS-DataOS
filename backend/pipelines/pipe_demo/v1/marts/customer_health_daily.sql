@@ -1,0 +1,1 @@
+select customer_id, current_date as day, count(*) as orders_30d from {{ ref('stg_orders') }} group by 1, 2

@@ -1,0 +1,15 @@
+name: Bug report
+description: File a bug report
+body:
+  - type: textarea
+    attributes: {label: Problem, description: What happened vs what you expected}
+  - type: textarea
+    attributes: {label: Reproduction, description: Exact commands/questions to reproduce}
+  - type: textarea
+    attributes: {label: Evidence, description: Logs, run ids, eval files}
+  - type: checkboxes
+    attributes:
+      label: Checklist
+      options:
+        - {label: No secrets pasted}
+        - {label: Mock vs real LLM noted}

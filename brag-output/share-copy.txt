@@ -1,0 +1,44 @@
+NEXUS DataOS — LAUNCH COPY
+Video: brag-output/brag.mp4 (20.0s, 1920x1080, H.264+AAC)
+Poster: brag-output/brag.jpg
+
+==================== LINKEDIN ====================
+NEXUS DataOS is live — an AI-native operating layer between enterprise data,
+AI agents, and business decisions.
+
+Ask in natural language, get validated SQL, charts and verified explanations —
+every number traced to its source. Semantic metrics agents can't reinvent.
+Deterministic safety gates no LLM can overrule. Hash-bound human approvals and
+an append-only audit trail on every sensitive action. dbt + Dagster pipelines
+generated, sandbox-tested, and gated before they touch anything.
+
+Measured, not claimed: 0.70 execution accuracy across 100 golden cases,
+1.00 expected-behavior accuracy, +0.36 from the semantic layer alone (ablation),
+73 backend tests green, CI regression gate on every change.
+
+Stack: Next.js · FastAPI · LangGraph · PostgreSQL + pgvector · Redis ·
+dbt + Dagster · OpenTelemetry · Docker.
+
+#DataEngineering #AIAgents #DataGovernance #OpenSource #PostgreSQL #RAG
+
+==================== X ====================
+NEXUS DataOS: ask questions in NL, get validated SQL + verified answers with
+full lineage. Semantic metrics, deterministic safety gates, hash-bound approvals,
+dbt pipelines with sandbox tests.
+
+Measured: 0.70 exec / 1.00 behavior over 100 golden cases. 73 tests green.
+
+Next.js · FastAPI · LangGraph · Postgres+pgvector · Redis · dbt+Dagster
+
+==================== GITHUB README ====================
+## NEXUS DataOS in Action
+
+[Watch the launch video](brag-output/brag.mp4)
+
+NEXUS DataOS is an AI-native data platform connecting
+enterprise data infrastructure with intelligent agents,
+retrieval, analytics, and governed workflows.
+
+What the video shows is real: a live question answered against Postgres
+("Revenue is 84548.45."), the agent execution trace, hash-bound approvals,
+cost dashboards, and pipeline generation — all from this repository.

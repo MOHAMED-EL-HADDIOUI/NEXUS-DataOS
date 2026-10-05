@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw
+    database: nexus_demo
+    schema: public
+    tables:
+      - name: customers
+      - name: orders
+      - name: reviews

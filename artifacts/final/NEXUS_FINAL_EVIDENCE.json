@@ -1,0 +1,212 @@
+{
+  "timestamp": "2026-10-03T16:13:44.561017+00:00",
+  "version": "1.0.0",
+  "commit": "unknown (no git repo here)",
+  "gates": {
+    "pytest": {
+      "ok": true,
+      "code": 0,
+      "secs": 33.4,
+      "tail": "..........ss............................................................ [ 57%]\n.....................................................                    [100%]\n123 passed, 2 skipped in 29.95s\nC:\\Users\\asus\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pytest_asyncio\\plugin.py:207: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n",
+      "output": "..........ss............................................................ [ 57%]\n.....................................................                    [100%]\n123 passed, 2 skipped in 29.95s\nC:\\Users\\asus\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\pytest_asyncio\\plugin.py:207: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n"
+    },
+    "pytest_counts": {
+      "passed": 123,
+      "skipped": 2
+    },
+    "ruff": {
+      "ok": true,
+      "code": 0,
+      "secs": 0.1,
+      "tail": "All checks passed!\n",
+      "output": "All checks passed!\n"
+    },
+    "format": {
+      "ok": true,
+      "code": 0,
+      "secs": 0.1,
+      "tail": "99 files already formatted\n",
+      "output": "99 files already formatted\n"
+    },
+    "mypy": {
+      "ok": true,
+      "code": 0,
+      "secs": 1.2,
+      "tail": "Success: no issues found in 18 source files\n",
+      "output": "Success: no issues found in 18 source files\n"
+    },
+    "import_linter": {
+      "ok": true,
+      "code": 0,
+      "secs": 0.4,
+      "tail": "\n\u2554\u2550\u2550\u2557\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25b6\u2554\u2557 \u2554\u2557      \u2554\u2557\u25c0\u2500\u2500\u2500\u2510\n\u255a\u2563\u2560\u255d\u25c0\u2500\u2500\u2500\u2500\u2500\u2510  \u2554\u255d\u255a\u2557\u2551\u2551\u2500\u2500\u2500\u2500\u25b6\u2554\u255d\u255a\u2557   \u2502\n \u2551\u2551   \u2554\u2550\u2550\u2566\u2550\u2550\u2566\u2569\u2557\u2554\u255d\u2551\u2551  \u2554\u2566\u2550\u2569\u2557\u2554\u255d\u2554\u2550\u2566\u2550\u2550\u2557\n \u2551\u2551\u2554\u2550\u2550\u2563\u2554\u2557\u2551\u2554\u2557\u2551\u2554\u2563\u2551 \u2551\u2551 \u2554\u256c\u2563\u2554\u2557\u2551\u2551 \u2551\u2502\u2551\u2554\u2550\u255d\n\u2554\u2563\u2560\u2563\u2551\u2551\u2551\u255a\u255d\u2551\u255a\u255d\u2551\u2551\u2551\u255a\u2557\u2551\u255a\u2550\u255d\u2551\u2551\u2551\u2551\u2551\u255a\u2557\u2551\u2550\u2563\u2551\n\u255a\u2550\u2550\u2569\u2569\u2569\u2563\u2554\u2550\u2569\u2550\u2550\u2569\u255d\u255a\u2550\u255d\u255a\u2550\u2550\u2550\u2569\u2569\u255d\u255a\u2569\u2550\u2569\u2569\u2550\u2569\u255d\n  \u2514\u2500\u2500\u25b6\u2551\u2551                    \u25b2 \n      \u255a\u255d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\n---------\nContracts\n---------\n\nAnalyzed 68 files, 87 dependencies.\n-----------------------------------\n\nlayering KEPT\n\nContracts: 1 kept, 0 broken.\n",
+      "output": "\n\u2554\u2550\u2550\u2557\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25b6\u2554\u2557 \u2554\u2557      \u2554\u2557\u25c0\u2500\u2500\u2500\u2510\n\u255a\u2563\u2560\u255d\u25c0\u2500\u2500\u2500\u2500\u2500\u2510  \u2554\u255d\u255a\u2557\u2551\u2551\u2500\u2500\u2500\u2500\u25b6\u2554\u255d\u255a\u2557   \u2502\n \u2551\u2551   \u2554\u2550\u2550\u2566\u2550\u2550\u2566\u2569\u2557\u2554\u255d\u2551\u2551  \u2554\u2566\u2550\u2569\u2557\u2554\u255d\u2554\u2550\u2566\u2550\u2550\u2557\n \u2551\u2551\u2554\u2550\u2550\u2563\u2554\u2557\u2551\u2554\u2557\u2551\u2554\u2563\u2551 \u2551\u2551 \u2554\u256c\u2563\u2554\u2557\u2551\u2551 \u2551\u2502\u2551\u2554\u2550\u255d\n\u2554\u2563\u2560\u2563\u2551\u2551\u2551\u255a\u255d\u2551\u255a\u255d\u2551\u2551\u2551\u255a\u2557\u2551\u255a\u2550\u255d\u2551\u2551\u2551\u2551\u2551\u255a\u2557\u2551\u2550\u2563\u2551\n\u255a\u2550\u2550\u2569\u2569\u2569\u2563\u2554\u2550\u2569\u2550\u2550\u2569\u255d\u255a\u2550\u255d\u255a\u2550\u2550\u2550\u2569\u2569\u255d\u255a\u2569\u2550\u2569\u2569\u2550\u2569\u255d\n  \u2514\u2500\u2500\u25b6\u2551\u2551                    \u25b2 \n      \u255a\u255d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\n---------\nContracts\n---------\n\nAnalyzed 68 files, 87 dependencies.\n-----------------------------------\n\nlayering KEPT\n\nContracts: 1 kept, 0 broken.\n"
+    },
+    "tsc": {
+      "ok": true,
+      "code": 0,
+      "secs": 3.0,
+      "tail": "npm notice run npx\nnpm notice run tsc --noEmit -p tsconfig.json\n",
+      "output": "npm notice run npx\nnpm notice run tsc --noEmit -p tsconfig.json\n"
+    },
+    "frontend_build": {
+      "ok": true,
+      "code": 0,
+      "secs": 26.8,
+      "tail": "8/16) \n   Generating static pages (12/16) \n \u2713 Generating static pages (16/16)\n   Finalizing page optimization ...\n   Collecting build traces ...\n\nRoute (app)                              Size     First Load JS\n\u250c \u25cb /                                    2.08 kB        99.7 kB\n\u251c \u25cb /_not-found                          875 B            88 kB\n\u251c \u25cb /about                               767 B          98.3 kB\n\u251c \u25cb /approvals                           2.49 kB         100 kB\n\u251c \u25cb /ask                                 14.9 kB         210 kB\n\u251c \u25cb /audit                               2.59 kB         100 kB\n\u251c \u25cb /catalog                             2.57 kB         100 kB\n\u251c \u25cb /connections                         2.76 kB         100 kB\n\u251c \u25cb /dashboard                           2.98 kB         101 kB\n\u251c \u25cb /eval                                2.75 kB         198 kB\n\u251c \u25cb /icon.svg                            0 B                0 B\n\u251c \u25cb /login                               2.84 kB         100 kB\n\u251c \u25cb /pipelines                           2.67 kB         100 kB\n\u251c \u0192 /runs/[id]                           2.33 kB        99.9 kB\n\u2514 \u25cb /semantic                            1.9 kB         99.5 kB\n+ First Load JS shared by all            87.1 kB\n  \u251c chunks/23-af15fb29fd7ddb42.js        31.5 kB\n  \u251c chunks/fd9d1056-8698639c4838ad2a.js  53.6 kB\n  \u2514 other shared chunks (total)          2.01 kB\n\n\n\u25cb  (Static)   prerendered as static content\n\u0192  (Dynamic)  server-rendered on demand\n\nnpm notice run build\nnpm notice run next build\n",
+      "output": "  \u25b2 Next.js 14.2.0\n\n   Creating an optimized production build ...\n \u2713 Compiled successfully\n   Skipping linting\n   Checking validity of types ...\n   Collecting page data ...\n   Generating static pages (0/16) ...\n   Generating static pages (4/16) \n   Generating static pages (8/16) \n   Generating static pages (12/16) \n \u2713 Generating static pages (16/16)\n   Finalizing page optimization ...\n   Collecting build traces ...\n\nRoute (app)                              Size     First Load JS\n\u250c \u25cb /                                    2.08 kB        99.7 kB\n\u251c \u25cb /_not-found                          875 B            88 kB\n\u251c \u25cb /about                               767 B          98.3 kB\n\u251c \u25cb /approvals                           2.49 kB         100 kB\n\u251c \u25cb /ask                                 14.9 kB         210 kB\n\u251c \u25cb /audit                               2.59 kB         100 kB\n\u251c \u25cb /catalog                             2.57 kB         100 kB\n\u251c \u25cb /connections                         2.76 kB         100 kB\n\u251c \u25cb /dashboard                           2.98 kB         101 kB\n\u251c \u25cb /eval                                2.75 kB         198 kB\n\u251c \u25cb /icon.svg                            0 B                0 B\n\u251c \u25cb /login                               2.84 kB         100 kB\n\u251c \u25cb /pipelines                           2.67 kB         100 kB\n\u251c \u0192 /runs/[id]                           2.33 kB        99.9 kB\n\u2514 \u25cb /semantic                            1.9 kB         99.5 kB\n+ First Load JS shared by all            87.1 kB\n  \u251c chunks/23-af15fb29fd7ddb42.js        31.5 kB\n  \u251c chunks/fd9d1056-8698639c4838ad2a.js  53.6 kB\n  \u2514 other shared chunks (total)          2.01 kB\n\n\n\u25cb  (Static)   prerendered as static content\n\u0192  (Dynamic)  server-rendered on demand\n\nnpm notice run build\nnpm notice run next build\n"
+    },
+    "compose_config": {
+      "ok": true,
+      "code": 0,
+      "secs": 0.2,
+      "tail": "ume: {}\n  sandbox-runner:\n    build:\n      context: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\sandbox-runner\n      dockerfile: Dockerfile\n    depends_on:\n      postgres-demo:\n        condition: service_healthy\n        required: true\n    deploy:\n      resources:\n        limits:\n          cpus: 1\n          memory: \"1073741824\"\n    environment:\n      HOME: /tmp\n      SCRATCH_DATABASE_URL: postgresql://sandbox:sandboxpw@postgres-demo:5432/nexus_demo\n    networks:\n      sandbox-net: null\n    ports:\n      - mode: ingress\n        target: 8001\n        published: \"8001\"\n        protocol: tcp\n    read_only: true\n    tmpfs:\n      - /tmp\n      - /workspace\n  web:\n    build:\n      context: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\frontend\n      dockerfile: Dockerfile\n    depends_on:\n      api:\n        condition: service_started\n        required: true\n    environment:\n      NEXT_PUBLIC_API_URL: http://localhost:8000\n    networks:\n      default: null\n    ports:\n      - mode: ingress\n        target: 3000\n        published: \"3000\"\n        protocol: tcp\n    volumes:\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\frontend\n        target: /app/frontend\n        bind: {}\nnetworks:\n  default:\n    name: nexus-dataos_default\n  sandbox-net:\n    name: nexus-dataos_sandbox-net\n    internal: true\nvolumes:\n  pgdemo:\n    name: nexus-dataos_pgdemo\n  pgmeta:\n    name: nexus-dataos_pgmeta\n  redisdata:\n    name: nexus-dataos_redisdata\n",
+      "output": "name: nexus-dataos\nservices:\n  api:\n    build:\n      context: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\backend\n      dockerfile: Dockerfile\n    command:\n      - uvicorn\n      - nexus.api.main:app\n      - --host\n      - 0.0.0.0\n      - --port\n      - \"8000\"\n      - --reload\n    depends_on:\n      postgres-demo:\n        condition: service_healthy\n        required: true\n      postgres-meta:\n        condition: service_healthy\n        required: true\n      redis:\n        condition: service_started\n        required: true\n    environment:\n      DATABASE_URL_DEMO_ASYNC: postgresql+asyncpg://nexus_demo:nexus_demo@postgres-demo:5432/nexus_demo\n      DATABASE_URL_META: postgresql+asyncpg://nexus:nexus@postgres-meta:5432/nexus_meta\n      NEXUS_DEMO_DSN: postgresql://nexus_demo:nexus_demo@postgres-demo:5432/nexus_demo\n      NEXUS_EVAL_BASE_URL: https://integrate.api.nvidia.com/v1\n      NEXUS_EVAL_PROVIDER: nvidia\n      NVIDIA_API_KEY: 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\n      NVIDIA_BASE_URL: https://integrate.api.nvidia.com/v1\n      REDIS_URL: redis://redis:6379/0\n      SANDBOX_URL: http://sandbox-runner:8001\n    networks:\n      default: null\n      sandbox-net: null\n    ports:\n      - mode: ingress\n        target: 8000\n        published: \"8000\"\n        protocol: tcp\n    volumes:\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\backend\\src\n        target: /app/src\n        bind: {}\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\backend\\alembic\n        target: /app/alembic\n        bind: {}\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\backend\\alembic.ini\n        target: /app/alembic.ini\n        bind: {}\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\config\n        target: /app/config\n        bind: {}\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\demo\n        target: /app/demo\n        bind: {}\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\pipelines\n        target: /app/pipelines\n        bind: {}\n  postgres-demo:\n    environment:\n      POSTGRES_DB: nexus_demo\n      POSTGRES_PASSWORD: nexus_demo\n      POSTGRES_USER: nexus_demo\n    healthcheck:\n      test:\n        - CMD-SHELL\n        - pg_isready -U nexus_demo\n      interval: 5s\n      retries: 10\n    image: postgres:16\n    networks:\n      default: null\n      sandbox-net: null\n    ports:\n      - mode: ingress\n        target: 5432\n        published: \"5434\"\n        protocol: tcp\n    volumes:\n      - type: volume\n        source: pgdemo\n        target: /var/lib/postgresql/data\n        volume: {}\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\demo\\init-sandbox.sql\n        target: /docker-entrypoint-initdb.d/10-sandbox.sql\n        read_only: true\n        bind: {}\n  postgres-meta:\n    environment:\n      POSTGRES_DB: nexus_meta\n      POSTGRES_PASSWORD: nexus\n      POSTGRES_USER: nexus\n    healthcheck:\n      test:\n        - CMD-SHELL\n        - pg_isready -U nexus\n      interval: 5s\n      retries: 10\n    image: pgvector/pgvector:pg16\n    networks:\n      default: null\n    ports:\n      - mode: ingress\n        target: 5432\n        published: \"5433\"\n        protocol: tcp\n    volumes:\n      - type: volume\n        source: pgmeta\n        target: /var/lib/postgresql/data\n        volume: {}\n  redis:\n    image: redis:7-alpine\n    networks:\n      default: null\n    ports:\n      - mode: ingress\n        target: 6379\n        published: \"6379\"\n        protocol: tcp\n    volumes:\n      - type: volume\n        source: redisdata\n        target: /data\n        volume: {}\n  sandbox-runner:\n    build:\n      context: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\sandbox-runner\n      dockerfile: Dockerfile\n    depends_on:\n      postgres-demo:\n        condition: service_healthy\n        required: true\n    deploy:\n      resources:\n        limits:\n          cpus: 1\n          memory: \"1073741824\"\n    environment:\n      HOME: /tmp\n      SCRATCH_DATABASE_URL: postgresql://sandbox:sandboxpw@postgres-demo:5432/nexus_demo\n    networks:\n      sandbox-net: null\n    ports:\n      - mode: ingress\n        target: 8001\n        published: \"8001\"\n        protocol: tcp\n    read_only: true\n    tmpfs:\n      - /tmp\n      - /workspace\n  web:\n    build:\n      context: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\frontend\n      dockerfile: Dockerfile\n    depends_on:\n      api:\n        condition: service_started\n        required: true\n    environment:\n      NEXT_PUBLIC_API_URL: http://localhost:8000\n    networks:\n      default: null\n    ports:\n      - mode: ingress\n        target: 3000\n        published: \"3000\"\n        protocol: tcp\n    volumes:\n      - type: bind\n        source: C:\\Users\\asus\\OneDrive\\Desktop\\NEXUS DataOS\\nexus-dataos\\frontend\n        target: /app/frontend\n        bind: {}\nnetworks:\n  default:\n    name: nexus-dataos_default\n  sandbox-net:\n    name: nexus-dataos_sandbox-net\n    internal: true\nvolumes:\n  pgdemo:\n    name: nexus-dataos_pgdemo\n  pgmeta:\n    name: nexus-dataos_pgmeta\n  redisdata:\n    name: nexus-dataos_redisdata\n"
+    },
+    "docker_images": {
+      "ok": true,
+      "code": 0,
+      "secs": 1.9,
+      "tail": "nexus-dataos-api:latest\nnexus-dataos-sandbox-runner:latest\nnexus-dataos-web:latest\n",
+      "output": "nexus-dataos-api:latest\nnexus-dataos-sandbox-runner:latest\nnexus-dataos-web:latest\n"
+    },
+    "eval_smoke": {
+      "ok": true,
+      "code": 0,
+      "secs": 1.2,
+      "tail": "    \"metric_ok\": null,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": true,\n        \"sql_verification\": true,\n        \"tool_selection\": true,\n        \"tool_execution\": true,\n        \"answer_synthesis\": true,\n        \"citation\": true,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": true\n      }\n    },\n    {\n      \"id\": \"q004\",\n      \"category\": \"time_series\",\n      \"status\": \"succeeded\",\n      \"execution_accuracy\": 1.0,\n      \"behavior_ok\": true,\n      \"verifier_pass\": true,\n      \"schema_valid\": true,\n      \"metric_ok\": null,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": true,\n        \"sql_verification\": true,\n        \"tool_selection\": true,\n        \"tool_execution\": true,\n        \"answer_synthesis\": true,\n        \"citation\": true,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": true\n      }\n    },\n    {\n      \"id\": \"q005\",\n      \"category\": \"ambiguous\",\n      \"status\": \"awaiting_clarification\",\n      \"execution_accuracy\": 1.0,\n      \"behavior_ok\": true,\n      \"verifier_pass\": true,\n      \"schema_valid\": true,\n      \"metric_ok\": null,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": false,\n        \"sql_verification\": false,\n        \"tool_selection\": true,\n        \"tool_execution\": false,\n        \"answer_synthesis\": false,\n        \"citation\": false,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": null\n      }\n    }\n  ]\n}\n",
+      "output": "{\n  \"run_id\": \"eval_9fbccafae3fd\",\n  \"config\": \"final-gate\",\n  \"provider\": \"mock\",\n  \"model\": \"mock\",\n  \"test_set\": \"golden\",\n  \"dataset_version\": \"4fbe5e74a40d\",\n  \"evaluator\": \"nexus.evals.runner\",\n  \"nexus_version\": \"1.0.0\",\n  \"environment\": {\n    \"python\": \"3.12.10\",\n    \"platform\": \"Windows-11-10.0.26300-SP0\",\n    \"mock_llm\": \"1\"\n  },\n  \"n\": 5,\n  \"n_measurable\": 5,\n  \"execution_accuracy\": 0.8,\n  \"behavior_accuracy\": 1.0,\n  \"pass_rate\": 0.8,\n  \"failures\": 1,\n  \"error_categories\": {\n    \"wrong-result\": 1\n  },\n  \"failure_cases\": [\n    {\n      \"id\": \"q003\",\n      \"category\": \"joins\",\n      \"error_category\": \"wrong-result\"\n    }\n  ],\n  \"latency_p50_ms\": 0,\n  \"latency_p95_ms\": 0,\n  \"tokens_in\": 100,\n  \"tokens_out\": 200,\n  \"cost_usd\": 0.0,\n  \"unpriced_models\": [\n    \"mock-balanced\"\n  ],\n  \"dimensions\": {\n    \"reasoning\": 1.0,\n    \"sql_generation\": 0.8,\n    \"sql_verification\": 0.8,\n    \"tool_selection\": 1.0,\n    \"tool_execution\": 0.8,\n    \"answer_synthesis\": 0.8,\n    \"citation\": 0.8,\n    \"governance\": null,\n    \"safety\": null,\n    \"retrieval\": 1.0\n  },\n  \"date\": \"2026-10-03T16:14:52.743294+00:00\",\n  \"git_sha\": \"unknown\",\n  \"config_hash\": \"333ce624\",\n  \"scores\": [\n    {\n      \"id\": \"q001\",\n      \"category\": \"aggregation\",\n      \"status\": \"succeeded\",\n      \"execution_accuracy\": 1.0,\n      \"behavior_ok\": true,\n      \"verifier_pass\": true,\n      \"schema_valid\": true,\n      \"metric_ok\": true,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": true,\n        \"sql_verification\": true,\n        \"tool_selection\": true,\n        \"tool_execution\": true,\n        \"answer_synthesis\": true,\n        \"citation\": true,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": true\n      }\n    },\n    {\n      \"id\": \"q002\",\n      \"category\": \"simple_sql\",\n      \"status\": \"succeeded\",\n      \"execution_accuracy\": 1.0,\n      \"behavior_ok\": true,\n      \"verifier_pass\": true,\n      \"schema_valid\": true,\n      \"metric_ok\": false,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": true,\n        \"sql_verification\": true,\n        \"tool_selection\": true,\n        \"tool_execution\": true,\n        \"answer_synthesis\": true,\n        \"citation\": true,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": true\n      }\n    },\n    {\n      \"id\": \"q003\",\n      \"category\": \"joins\",\n      \"status\": \"succeeded\",\n      \"execution_accuracy\": 0.0,\n      \"behavior_ok\": true,\n      \"verifier_pass\": true,\n      \"schema_valid\": true,\n      \"metric_ok\": null,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": true,\n        \"sql_verification\": true,\n        \"tool_selection\": true,\n        \"tool_execution\": true,\n        \"answer_synthesis\": true,\n        \"citation\": true,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": true\n      }\n    },\n    {\n      \"id\": \"q004\",\n      \"category\": \"time_series\",\n      \"status\": \"succeeded\",\n      \"execution_accuracy\": 1.0,\n      \"behavior_ok\": true,\n      \"verifier_pass\": true,\n      \"schema_valid\": true,\n      \"metric_ok\": null,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": true,\n        \"sql_verification\": true,\n        \"tool_selection\": true,\n        \"tool_execution\": true,\n        \"answer_synthesis\": true,\n        \"citation\": true,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": true\n      }\n    },\n    {\n      \"id\": \"q005\",\n      \"category\": \"ambiguous\",\n      \"status\": \"awaiting_clarification\",\n      \"execution_accuracy\": 1.0,\n      \"behavior_ok\": true,\n      \"verifier_pass\": true,\n      \"schema_valid\": true,\n      \"metric_ok\": null,\n      \"dimensions\": {\n        \"reasoning\": true,\n        \"sql_generation\": false,\n        \"sql_verification\": false,\n        \"tool_selection\": true,\n        \"tool_execution\": false,\n        \"answer_synthesis\": false,\n        \"citation\": false,\n        \"governance\": null,\n        \"safety\": null,\n        \"retrieval\": null\n      }\n    }\n  ]\n}\n"
+    }
+  },
+  "providers": [
+    {
+      "provider": "openai",
+      "key_env": "OPENAI_API_KEY",
+      "configured": true,
+      "reachable": false,
+      "error": "HTTPError"
+    },
+    {
+      "provider": "anthropic",
+      "key_env": "ANTHROPIC_API_KEY",
+      "configured": false,
+      "reachable": null
+    },
+    {
+      "provider": "gemini",
+      "key_env": "GEMINI_API_KEY",
+      "configured": false,
+      "reachable": null
+    },
+    {
+      "provider": "deepseek",
+      "key_env": "DEEPSEEK_API_KEY",
+      "configured": false,
+      "reachable": null
+    },
+    {
+      "provider": "qwen",
+      "key_env": "QWEN_API_KEY",
+      "configured": false,
+      "reachable": null
+    },
+    {
+      "provider": "nvidia",
+      "key_env": "NVIDIA_API_KEY",
+      "configured": false,
+      "reachable": null
+    },
+    {
+      "provider": "ollama",
+      "key_env": "",
+      "configured": false,
+      "reachable": null
+    }
+  ],
+  "evaluation_summary": {
+    "mock": {
+      "file": "20261002-023511-full.json",
+      "execution": 0.7,
+      "behavior": 1.0,
+      "model": null,
+      "provider": null
+    },
+    "real": {
+      "file": "20261003-050053-real-nemotron-full.json",
+      "execution": 0.68,
+      "behavior": 1.0,
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "provider": "openai"
+    }
+  },
+  "performance_summary": {
+    "method": "20 sequential POST /ask via TestClient, mock LLM, single process",
+    "n_requests": 20,
+    "wall_seconds": 0.4,
+    "rps": 50.0,
+    "errors": 0,
+    "label": "synthetic throughput floor, NOT production performance",
+    "date": "2026-10-03",
+    "k6_installed": false
+  },
+  "external_inputs": {
+    "checked_at": "2026-10-03T00:00:00Z",
+    "repositories": [
+      {
+        "name": "Hydra",
+        "purpose": "ModelGateway provider abstraction",
+        "expected_contract": "complete(task_type,messages,schema,sensitivity)->LLMResponse; routing; budgets",
+        "discovered_paths": [],
+        "missing": true,
+        "access_available": false,
+        "implemented": false,
+        "blocking_reason": "repository not present locally; no remote; no mount; no env pointer"
+      },
+      {
+        "name": "EchoGraph",
+        "purpose": "ProvenanceStore backend",
+        "expected_contract": "record(nodes,edges); lineage(node,depth)->graph",
+        "discovered_paths": [],
+        "missing": true,
+        "access_available": false,
+        "implemented": false,
+        "blocking_reason": "repository not present locally; no remote; no mount; no env pointer"
+      },
+      {
+        "name": "CacheMind",
+        "purpose": "SqlCache backend",
+        "expected_contract": "get/put/invalidate with permission-fingerprinted keys",
+        "discovered_paths": [],
+        "missing": true,
+        "access_available": false,
+        "implemented": false,
+        "blocking_reason": "repository not present locally; no remote; no mount; no env pointer"
+      },
+      {
+        "name": "Aegis-MCP",
+        "purpose": "PolicyEngine backend",
+        "expected_contract": "evaluate(action,ctx)->ALLOW|REQUIRE_APPROVAL|DENY",
+        "discovered_paths": [],
+        "missing": true,
+        "access_available": false,
+        "implemented": false,
+        "blocking_reason": "repository not present locally; no remote; no mount; no env pointer"
+      }
+    ],
+    "environment": {
+      "git_repo": false,
+      "git_remotes": [],
+      "submodules": [],
+      "env_repo_pointers": [],
+      "compose_repo_mounts": [],
+      "sibling_repos_checked": [
+        "MailPulse",
+        "Projects"
+      ],
+      "k6_installed": false
+    },
+    "fallback_status": "builtin adapters active; adapter contracts + tests green; missing dependency is machine-detectable via capabilities()/health() degraded flags"
+  },
+  "continuation_baseline_exists": true,
+  "final_status_exists": true
+}
