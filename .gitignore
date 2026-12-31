@@ -17,3 +17,10 @@ eval_artifacts/
 coverage/
 .mypy_cache/
 .ruff_cache/
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template.secure
